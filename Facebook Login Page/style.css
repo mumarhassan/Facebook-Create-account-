@@ -1,0 +1,191 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: border-box;
+    background-color: #f2f4f7;
+}
+
+.logo>img{
+    width: 340px;
+    height: 120px;
+    margin-top: 200px;
+    font-weight: 700;
+    margin-left: 200px;
+    font-size: 40px;
+
+}
+.logo>p{
+    font-family: SFProDisplay-Regular, Helvetica, Arial, sans-serif;;
+    color: #1c1e21;
+    font-size: 32px;
+    line-height: 37px;
+    font-weight: 500;
+    margin-left: 232px;
+    
+    margin-top: -20px;
+}
+
+.box {
+    width: 450px;
+    height: 400px;
+    background-color: #ffffff;
+        
+    margin-top: -220px;
+    margin-left: 900px;
+    border-radius: 10px;
+    
+    
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.box>input{
+    display: block;
+    width: 390px;
+    height: 25px;
+    padding: 15px;
+    font-size: 18px;
+margin-left: 13px;
+margin-top: 17px;
+background-color: white;
+border-radius: 5px;
+color: gray;
+border: 2px solid whitesmoke ;
+    
+}
+.box>input:focus{
+    border: 1px solid #0866ff;
+    outline: #0866ff;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.box>button{
+    
+    width: 423px;
+    height: 50px;
+    padding: 15px;
+    font-size: 22px;
+margin-left: 13px;
+margin-top: 16px;
+background-color: #0866ff;
+border-radius: 6px;
+color: #ffffff;
+font-family:SFProDisplay-Regular, Helvetica, Arial, sans-serif;
+border: none;
+
+cursor: pointer;
+font-weight: 600;
+    
+}
+
+a{
+    color: #ffffff;
+    text-decoration: none;
+    background: none;
+
+
+}
+
+.box>p{
+    font-family: SFProDisplay-Regular, Helvetica, Arial, sans-serif;
+    color: #0866ff;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 20px;
+    
+    background: none;
+}
+.box>p:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.box1 {
+    background: none;
+}
+.box1>button{
+    width: 200px;
+    height: 50px;
+    font-size: 18px;
+    background-color: #42b72a;
+    border-radius: 6px;
+    color: #ffffff;
+    border: none;
+    margin-left: 130px;
+    margin-top: 30px;
+    cursor: pointer;
+    
+}
+
+.text>p{
+    font-family: SFProDisplay-Regular, Helvetica, Arial, sans-serif;
+    
+    margin-top: 220px;
+    margin-right: -375px;
+    font-size: 14px;
+    
+}
+
+/* @media only screen and (max-width: 768px) {
+    .logo>p{
+        display: none;
+    }
+    .logo>img{
+        margin-bottom: 240px;
+        
+    }
+} */
+/* 
+@media only screen and (max-width:1024px) {
+        .logo>p{
+            margin-left: 30px;
+            font-size: 25px;
+        }
+        .logo>img{
+            margin-left: -4px;
+        }
+        .box {
+            margin-right: 90px;
+        }
+} */
+
+@media only screen and (max-width: 1455px) {
+    .logo>p{
+        font-size: 25px;
+    }
+    
+}
+@media only screen and (max-width: 1334px) {
+    .logo>p{
+        display: none;
+    }
+}
+
+@media only screen and (max-width:1202px) {
+    .logo>img{
+        align-items: center;
+        justify-content: center;
+        background: none;
+        margin-bottom: 200px;
+                
+    }
+
+    
+    
+}
+
+@media only screen and (max-width:1208px) {
+    .logo>img{
+        /* position: fixed; */
+    }
+}
+@media only screen and (max-width:810px) {
+    .logo>img{
+        margin-top: 300px;
+        column-gap: 30px;
+        
+        
+    }
+
+    .box{
+        
+    }
+}
